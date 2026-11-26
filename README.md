@@ -155,15 +155,6 @@ FlySky FS-i6X + receptor FS-iA6B · Mini560 (5 V) · XL4015 (6 V) · LiPo Tattu 
 30 A · CP2102 · ST-Link V2 · perfil 2020 · lámina de aluminio · PETG (Bambu Lab A1). Lista completa en
 [`docs/arquitectura.md`](docs/arquitectura.md#materiales).
 
-## Equipo
-
-Equipo 3 del Laboratorio de Sistemas Embebidos (IBERO), con el Mtro. Ubaldo García Medina.
-
-| Integrante | Aporte |
-|---|---|
-| **Orlando Camacho** | Diseño mecánico y electrónico, armado, soldadura, firmware e integración. |
-| **Iker** | Reporte final del proyecto. |
-
 Herramientas: Keil µVision, SolidCraft, Bambu Studio y Python (manifold3d, trimesh, ezdxf).
 
 ## Licencia
