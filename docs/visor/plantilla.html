@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Robot bandera 3D</title>
+<style>
+  :root {
+    --bg: #eef1f4; --ink: #15181c; --ink-2: #5b636d; --line: #d3d8de; --chip: #ffffffd9;
+    --accent: #ff6a13; --accent-ink: #ffffff;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: var(--bg); color: var(--ink); }
+  #vista { position: fixed; inset: 0; }
+  #vista canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+  header { position: fixed; top: 0; left: 0; right: 0; padding: 16px 18px 0; pointer-events: none; }
+  h1 { margin: 0; font-size: 18px; font-weight: 650; letter-spacing: -0.01em; }
+  header p { margin: 4px 0 0; font-size: 13px; color: var(--ink-2); max-width: 46ch; line-height: 1.4; }
+  .barra { position: fixed; left: 0; right: 0; bottom: 0; padding: 10px 12px calc(12px + env(safe-area-inset-bottom));
+           display: flex; flex-direction: column; gap: 8px; align-items: center; }
+  .fila { display: flex; gap: 6px; flex-wrap: wrap; justify-content: center; }
+  button { font: inherit; font-size: 13px; border: 1px solid var(--line); background: var(--chip); color: var(--ink);
+           padding: 8px 12px; border-radius: 999px; cursor: pointer; backdrop-filter: blur(6px);
+           -webkit-backdrop-filter: blur(6px); min-height: 36px; }
+  button:hover { border-color: #aeb6bf; }
+  button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  button.principal { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: 600; }
+  button[aria-pressed="true"]:not(.principal) { background: var(--ink); color: #fff; border-color: var(--ink); }
+  .nota { font-size: 11px; color: var(--ink-2); text-align: center; }
+  #estado { position: fixed; inset: 0; display: grid; place-items: center; font-size: 14px; color: var(--ink-2); }
+  body.listo #estado { display: none; }
+  body.render header, body.render .barra, body.render #estado { display: none; }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+</head>
+<body>
+<div id="vista" aria-label="Modelo 3D del robot bandera con el corral y la compuerta montados. Arrastra para girarlo."></div>
+<div id="estado">Cargando el modelo…</div>
+<header>
+  <h1>Robot bandera · versión torneo</h1>
+  <p>STM32F103, 4WD con BTS7960 y chasis de aluminio. El corral al frente captura el cubo de 8 cm y la compuerta, movida por un DS3225, lo encierra.</p>
+</header>
+<div class="barra">
+  <div class="fila">
+    <button id="b-compuerta" class="principal" aria-pressed="false">Abrir compuerta</button>
+    <button id="b-tapa" aria-pressed="false">Ver electrónica</button>
+    <button id="b-giro" aria-pressed="true">Girar solo</button>
+  </div>
+  <div class="fila">
+    <button data-vista="tres_cuartos">3/4</button>
+    <button data-vista="frente">Frente</button>
+    <button data-vista="lateral">Lado</button>
+    <button data-vista="arriba">Arriba</button>
+    <button data-vista="atras">Atrás</button>
+  </div>
+  <div class="nota">Arrastra para girar · pellizca o usa la rueda para acercar · colores ilustrativos</div>
+</div>
+<script>if (new URLSearchParams(location.search).has('render')) document.body.classList.add('render');</script>
+<script>window.GLB_B64 = "__GLB__";</script>
+<script>__JS__</script>
+</body>
+</html>

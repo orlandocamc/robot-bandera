@@ -1,0 +1,14 @@
+{
+  "name": "visor-robot-bandera",
+  "private": true,
+  "description": "Visor 3D (three.js) del robot bandera",
+  "scripts": {
+    "build": "python3 armar.py ../../hardware/modelo/robot_bandera_torneo.glb visor.html"
+  },
+  "dependencies": {
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0"
+  }
+}

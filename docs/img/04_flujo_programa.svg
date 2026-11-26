@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1720" height="1585" viewBox="0 0 1720 1585"><defs><marker id="ar_vbat" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker><marker id="as_vbat" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker><marker id="ar_gnd" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#37474F"/></marker><marker id="as_gnd" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#37474F"/></marker><marker id="ar_v5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#E65100"/></marker><marker id="as_v5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#E65100"/></marker><marker id="ar_v6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6A1B9A"/></marker><marker id="as_v6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6A1B9A"/></marker><marker id="ar_v33" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00897B"/></marker><marker id="as_v33" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00897B"/></marker><marker id="ar_sig" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1565C0"/></marker><marker id="as_sig" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1565C0"/></marker><marker id="ar_uart" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D32"/></marker><marker id="as_uart" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D32"/></marker><marker id="ar_rf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#757575"/></marker><marker id="as_rf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#757575"/></marker><marker id="ar_ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2933"/></marker><marker id="as_ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2933"/></marker><marker id="ar_muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5F6B7A"/></marker><marker id="as_muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5F6B7A"/></marker><marker id="ar_box" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FFFFFF"/></marker><marker id="as_box" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FFFFFF"/></marker><marker id="ar_panel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F4F6F8"/></marker><marker id="as_panel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F4F6F8"/></marker><marker id="ar_mcu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#E8F0FE"/></marker><marker id="as_mcu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#E8F0FE"/></marker><marker id="ar_unused" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9AA5B1"/></marker><marker id="as_unused" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9AA5B1"/></marker></defs><rect x="0" y="0" width="1720" height="1585" fill="#FFFFFF"/>
+<text x="30" y="52" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="32" font-weight="800" fill="#1F2933" text-anchor="start">Robot bandera · diagrama de flujo de robot_rc.c</text>
+<text x="30" y="86" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="19" font-weight="400" fill="#5F6B7A" text-anchor="start">Lazo principal (cada 20 ms) y las dos interrupciones que lo alimentan</text>
+<rect x="330.0" y="120" width="220" height="48" rx="24" fill="#E8F0FE" stroke="#1565C0" stroke-width="2.5" opacity="1"/>
+<text x="440" y="151" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="16" font-weight="700" fill="#1F2933" text-anchor="middle">Inicio (reset)</text>
+<path d="M 440,168 L 440,200" fill="none" stroke="#1F2933" stroke-width="2.5" marker-end="url(#ar_ink)" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="205.0" y="200" width="470" height="169" rx="8" fill="#FFFFFF" stroke="#1565C0" stroke-width="2.5" opacity="1"/>
+<text x="440" y="225" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="16" font-weight="700" fill="#1F2933" text-anchor="middle">Configuración</text>
+<text x="440" y="246" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#1F2933" text-anchor="middle">Leer relojes (RCC) · SysTick a 1 ms</text>
+<text x="440" y="267" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#1F2933" text-anchor="middle">PB5 = 0 (drivers apagados desde el arranque)</text>
+<text x="440" y="288" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#1F2933" text-anchor="middle">TIM3: PWM 20 kHz, los 4 canales en 0</text>
+<text x="440" y="309" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#1F2933" text-anchor="middle">TIM4: 50 Hz con 1 µs de resolución, servos en 1500 µs</text>
+<text x="440" y="330" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#1F2933" text-anchor="middle">TIM1 CH1: captura en PA8 con interrupción</text>
+<text x="440" y="351" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#1F2933" text-anchor="middle">USART1 TX 115200 · LED PC13</text>
+<path d="M 440,369 L 440,395" fill="none" stroke="#1F2933" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 440,395 L 440,400" fill="none" stroke="#1F2933" stroke-width="2.5" marker-end="url(#ar_ink)" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 440,400 L 590,450 L 440,500 L 290,450 Z" fill="#FFF8E1" stroke="#F59E0B" stroke-width="2.5"/>
+<text x="440" y="455.25" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="600" fill="#1F2933" text-anchor="middle">¿Pasaron 20 ms?</text>
+<rect x="40" y="418" width="170" height="64" rx="8" fill="#FFFFFF" stroke="#2E7D32" stroke-width="2.5" opacity="1"/>
+<text x="125" y="444" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="14" font-weight="400" fill="#1F2933" text-anchor="middle">Enviar 1 byte de</text>
+<text x="125" y="464" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="14" font-weight="400" fill="#1F2933" text-anchor="middle">telemetría pendiente</text>
+<path d="M 290,450 L 210,450" fill="none" stroke="#1F2933" stroke-width="2.5" marker-end="url(#ar_ink)" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="232" y="442" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="14" font-weight="700" fill="#B45309" text-anchor="start">No</text>
+<path d="M 125,418 L 125,395 L 440,395" fill="none" stroke="#1F2933" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="440" cy="395" r="5" fill="#1F2933"/>
+<path d="M 440,500 L 440,535" fill="none" stroke="#1F2933" stroke-width="2.5" marker-end="url(#ar_ink)" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="448" y="522" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="14" font-weight="700" fill="#B45309" text-anchor="start">Sí</text>
+<rect x="205.0" y="535" width="470" height="64" rx="8" fill="#FFFFFF" stroke="#1565C0" stroke-width="2.5" opacity="1"/>
+<text x="440" y="560" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#1F2933" text-anchor="middle">Copiar la última trama PPM (interrupciones apagadas)</text>
+<text x="440" y="581" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#1F2933" text-anchor="middle">radio OK = trama de ≤ 100 ms con ≥ 4 canales</text>
+<path d="M 440,599 L 440,624" fill="none" stroke="#1F2933" stroke-width="2.5" marker-end="url(#ar_ink)" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 440,624 L 625,679 L 440,734 L 255,679 Z" fill="#FFF8E1" stroke="#F59E0B" stroke-width="2.5"/>
+<text x="440" y="674.5" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="600" fill="#1F2933" text-anchor="middle">¿Radio OK y centro</text>
+<text x="440" y="694.0" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="600" fill="#1F2933" text-anchor="middle">de sticks sin medir?</text>
+<rect x="720" y="641" width="290" height="76" rx="8" fill="#FFFFFF" stroke="#1565C0" stroke-width="2.5" opacity="1"/>
+<text x="865" y="667" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="13" font-weight="400" fill="#1F2933" text-anchor="middle">Sumar CH1, CH2, CH4; con 25</text>
+<text x="865" y="686" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="13" font-weight="400" fill="#1F2933" text-anchor="middle">tramas (≈ 0.5 s) fijar el centro</text>
+<text x="865" y="705" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="13" font-weight="400" fill="#1F2933" text-anchor="middle">(LED fijo: no tocar los sticks)</text>
+<path d="M 625,679 L 720,679" fill="none" stroke="#1F2933" stroke-width="2.5" marker-end="url(#ar_ink)" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="640" y="671" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="14" font-weight="700" fill="#B45309" text-anchor="start">Sí</text>
+<path d="M 865,717 L 865,764 L 440,764" fill="none" stroke="#1F2933" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="440" cy="764" r="5" fill="#1F2933"/>
+<path d="M 440,734 L 440,764" fill="none" stroke="#1F2933" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="448" y="755" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="14" font-weight="700" fill="#B45309" text-anchor="start">No</text>
+<path d="M 440,764 L 440,789" fill="none" stroke="#1F2933" stroke-width="2.5" marker-end="url(#ar_ink)" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 440,789 L 610,839 L 440,889 L 270,839 Z" fill="#FFF8E1" stroke="#F59E0B" stroke-width="2.5"/>
+<text x="440" y="834.5" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="600" fill="#1F2933" text-anchor="middle">¿Listo? (radio OK y</text>
+<text x="440" y="854.0" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="600" fill="#1F2933" text-anchor="middle">centro ya medido)</text>
+<rect x="720" y="801" width="290" height="76" rx="8" fill="#FFF5F5" stroke="#C62828" stroke-width="2.5" opacity="1"/>
+<text x="865" y="827" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="13" font-weight="400" fill="#1F2933" text-anchor="middle">Desarmar: PB5 = 0,</text>
+<text x="865" y="846" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="13" font-weight="400" fill="#1F2933" text-anchor="middle">motores en 0</text>
+<text x="865" y="865" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="13" font-weight="400" fill="#1F2933" text-anchor="middle">(los servos se quedan quietos)</text>
+<path d="M 610,839 L 720,839" fill="none" stroke="#1F2933" stroke-width="2.5" marker-end="url(#ar_ink)" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="625" y="831" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="14" font-weight="700" fill="#B45309" text-anchor="start">No</text>
+<path d="M 1010,839 L 1050,839" fill="none" stroke="#1F2933" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 440,889 L 440,924" fill="none" stroke="#1F2933" stroke-width="2.5" marker-end="url(#ar_ink)" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="448" y="911" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="14" font-weight="700" fill="#B45309" text-anchor="start">Sí</text>
+<rect x="205.0" y="924" width="470" height="64" rx="8" fill="#FFFFFF" stroke="#1565C0" stroke-width="2.5" opacity="1"/>
+<text x="440" y="949" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#1F2933" text-anchor="middle">Modo con CH5: &lt; 1400 µs MANEJAR, &gt; 1600 µs BRAZO</text>
+<text x="440" y="970" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#1F2933" text-anchor="middle">Sticks → −1000…+1000 con zona muerta de ±60 µs</text>
+<path d="M 440,988 L 440,1018" fill="none" stroke="#1F2933" stroke-width="2.5" marker-end="url(#ar_ink)" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="205.0" y="1018" width="470" height="127" rx="8" fill="#FFFFFF" stroke="#1565C0" stroke-width="2.5" opacity="1"/>
+<text x="440" y="1043" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="16" font-weight="700" fill="#1F2933" text-anchor="middle">Servos (por velocidad)</text>
+<text x="440" y="1064" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#1F2933" text-anchor="middle">codo ← CH4 (siempre)</text>
+<text x="440" y="1085" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#1F2933" text-anchor="middle">en BRAZO: hombro ← CH2, pinza ← CH1</text>
+<text x="440" y="1106" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#1F2933" text-anchor="middle">rampa ← posición del acelerador CH3</text>
+<text x="440" y="1127" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#1F2933" text-anchor="middle">limitar a su rango y escribir TIM4</text>
+<path d="M 440,1145 L 440,1175" fill="none" stroke="#1F2933" stroke-width="2.5" marker-end="url(#ar_ink)" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 440,1175 L 590,1220 L 440,1265 L 290,1220 Z" fill="#FFF8E1" stroke="#F59E0B" stroke-width="2.5"/>
+<text x="440" y="1225.25" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="600" fill="#1F2933" text-anchor="middle">¿Modo MANEJAR?</text>
+<rect x="720" y="1188" width="290" height="64" rx="8" fill="#FFF5F5" stroke="#C62828" stroke-width="2.5" opacity="1"/>
+<text x="865" y="1214" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="13" font-weight="400" fill="#1F2933" text-anchor="middle">Desarmar: PB5 = 0,</text>
+<text x="865" y="1233" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="13" font-weight="400" fill="#1F2933" text-anchor="middle">motores en 0</text>
+<path d="M 590,1220 L 720,1220" fill="none" stroke="#1F2933" stroke-width="2.5" marker-end="url(#ar_ink)" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="600" y="1212" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="14" font-weight="700" fill="#B45309" text-anchor="start">No (BRAZO)</text>
+<path d="M 1010,1220 L 1050,1220" fill="none" stroke="#1F2933" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 440,1265 L 440,1300" fill="none" stroke="#1F2933" stroke-width="2.5" marker-end="url(#ar_ink)" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="448" y="1286" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="14" font-weight="700" fill="#B45309" text-anchor="start">Sí</text>
+<rect x="205.0" y="1300" width="470" height="127" rx="8" fill="#FFFFFF" stroke="#1565C0" stroke-width="2.5" opacity="1"/>
+<text x="440" y="1325" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="16" font-weight="700" fill="#1F2933" text-anchor="middle">Motores</text>
+<text x="440" y="1346" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#1F2933" text-anchor="middle">izq = avance + giro, der = avance − giro</text>
+<text x="440" y="1367" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#1F2933" text-anchor="middle">escalar al tope de 70 % de duty</text>
+<text x="440" y="1388" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#1F2933" text-anchor="middle">armar tras 0.5 s con el stick derecho en neutro</text>
+<text x="440" y="1409" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#1F2933" text-anchor="middle">rampa de 200 %/s · PB5 = armado · escribir TIM3</text>
+<path d="M 440,1427 L 440,1462" fill="none" stroke="#1F2933" stroke-width="2.5" marker-end="url(#ar_ink)" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="205.0" y="1462" width="470" height="43" rx="8" fill="#FFFFFF" stroke="#1565C0" stroke-width="2.5" opacity="1"/>
+<text x="440" y="1487" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#1F2933" text-anchor="middle">LED según el estado · telemetría por USART1 cada 100 ms</text>
+<path d="M 1050,839 L 1050,1480" fill="none" stroke="#1F2933" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1050,1480 L 675,1480" fill="none" stroke="#1F2933" stroke-width="2.5" marker-end="url(#ar_ink)" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 440,1505 L 440,1535 L 20,1535 L 20,395 L 125,395" fill="none" stroke="#1F2933" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="30" y="1527" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="13" font-weight="400" fill="#5F6B7A" text-anchor="start" font-style="italic">regresa al lazo</text>
+<rect x="1090" y="110" width="610" height="1000" rx="14" fill="#F4F6F8" stroke="#D5DBE1" stroke-width="1.5" opacity="1"/>
+<text x="1110" y="145" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="20" font-weight="800" fill="#1F2933" text-anchor="start">Interrupciones</text>
+<rect x="1150.0" y="170" width="360" height="48" rx="24" fill="#E8F0FE" stroke="#1565C0" stroke-width="2.5" opacity="1"/>
+<text x="1330" y="201" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="16" font-weight="700" fill="#1F2933" text-anchor="middle">TIM1 CH1 · flanco de subida en PA8</text>
+<path d="M 1330,218 L 1330,248" fill="none" stroke="#1F2933" stroke-width="2.5" marker-end="url(#ar_ink)" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1140.0" y="248" width="380" height="43" rx="8" fill="#FFFFFF" stroke="#1565C0" stroke-width="2.5" opacity="1"/>
+<text x="1330" y="273" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#1F2933" text-anchor="middle">Δ = captura actual − captura anterior (µs)</text>
+<path d="M 1330,291 L 1330,316" fill="none" stroke="#1F2933" stroke-width="2.5" marker-end="url(#ar_ink)" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1330,316 L 1435,361 L 1330,406 L 1225,361 Z" fill="#FFF8E1" stroke="#F59E0B" stroke-width="2.5"/>
+<text x="1330" y="366.25" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="600" fill="#1F2933" text-anchor="middle">¿Δ &gt; 3 ms?</text>
+<rect x="1470" y="315" width="215" height="92" rx="8" fill="#FFFFFF" stroke="#1565C0" stroke-width="2.5" opacity="1"/>
+<text x="1577" y="341" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="13" font-weight="400" fill="#1F2933" text-anchor="middle">Sincronía: si hubo ≥ 4</text>
+<text x="1577" y="360" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="13" font-weight="400" fill="#1F2933" text-anchor="middle">canales, publicar la</text>
+<text x="1577" y="379" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="13" font-weight="400" fill="#1F2933" text-anchor="middle">trama y su hora</text>
+<path d="M 1435,361 L 1470,361" fill="none" stroke="#1F2933" stroke-width="2.5" marker-end="url(#ar_ink)" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1448" y="351" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="14" font-weight="700" fill="#B45309" text-anchor="start">Sí</text>
+<path d="M 1330,406 L 1330,451" fill="none" stroke="#1F2933" stroke-width="2.5" marker-end="url(#ar_ink)" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1338" y="429" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="14" font-weight="700" fill="#B45309" text-anchor="start">No</text>
+<path d="M 1330,451 L 1470,501 L 1330,551 L 1190,501 Z" fill="#FFF8E1" stroke="#F59E0B" stroke-width="2.5"/>
+<text x="1330" y="506.25" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="600" fill="#1F2933" text-anchor="middle">¿850 ≤ Δ ≤ 2150 µs?</text>
+<rect x="1505" y="461" width="180" height="80" rx="8" fill="#FFF5F5" stroke="#C62828" stroke-width="2.5" opacity="1"/>
+<text x="1595" y="487" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="13" font-weight="400" fill="#1F2933" text-anchor="middle">Ruido: tirar la</text>
+<text x="1595" y="506" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="13" font-weight="400" fill="#1F2933" text-anchor="middle">trama y esperar</text>
+<text x="1595" y="525" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="13" font-weight="400" fill="#1F2933" text-anchor="middle">otra sincronía</text>
+<path d="M 1470,501 L 1505,501" fill="none" stroke="#1F2933" stroke-width="2.5" marker-end="url(#ar_ink)" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1480" y="491" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="14" font-weight="700" fill="#B45309" text-anchor="start">No</text>
+<path d="M 1330,551 L 1330,586" fill="none" stroke="#1F2933" stroke-width="2.5" marker-end="url(#ar_ink)" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1338" y="573" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="14" font-weight="700" fill="#B45309" text-anchor="start">Sí</text>
+<rect x="1180.0" y="586" width="300" height="43" rx="8" fill="#FFFFFF" stroke="#1565C0" stroke-width="2.5" opacity="1"/>
+<text x="1330" y="611" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#1F2933" text-anchor="middle">Guardar como el siguiente canal</text>
+<path d="M 1330,629 L 1330,669" fill="none" stroke="#1F2933" stroke-width="2.5" marker-end="url(#ar_ink)" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1220.0" y="669" width="220" height="48" rx="24" fill="#FFFFFF" stroke="#1565C0" stroke-width="2.5" opacity="1"/>
+<text x="1330" y="700" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="16" font-weight="700" fill="#1F2933" text-anchor="middle">Regresar</text>
+<path d="M 1577,407 L 1577,431 L 1690,431 L 1690,693" fill="none" stroke="#1F2933" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1595,541 L 1595,561 L 1690,561" fill="none" stroke="#1F2933" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1690,693 L 1440,693" fill="none" stroke="#1F2933" stroke-width="2.5" marker-end="url(#ar_ink)" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1150.0" y="779" width="360" height="48" rx="24" fill="#E8F0FE" stroke="#1565C0" stroke-width="2.5" opacity="1"/>
+<text x="1330" y="810" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="16" font-weight="700" fill="#1F2933" text-anchor="middle">SysTick · cada 1 ms</text>
+<path d="M 1330,827 L 1330,857" fill="none" stroke="#1F2933" stroke-width="2.5" marker-end="url(#ar_ink)" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1180.0" y="857" width="300" height="43" rx="8" fill="#FFFFFF" stroke="#1565C0" stroke-width="2.5" opacity="1"/>
+<text x="1330" y="882" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#1F2933" text-anchor="middle">ms = ms + 1</text>
+<rect x="1110" y="940" width="570" height="110" rx="10" fill="#FFFFFF" stroke="#D5DBE1" stroke-width="1.5" opacity="1"/>
+<text x="1130" y="970" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="14" font-weight="400" fill="#1F2933" text-anchor="start">Las interrupciones solo guardan la trama y el tiempo.</text>
+<text x="1130" y="992" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="14" font-weight="400" fill="#1F2933" text-anchor="start">El lazo principal copia la trama con las interrupciones</text>
+<text x="1130" y="1014" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="14" font-weight="400" fill="#1F2933" text-anchor="start">apagadas, así nunca lee una trama a medias.</text>
+<text x="1130" y="1036" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="14" font-weight="400" fill="#1F2933" text-anchor="start">Sin trama en 100 ms = sin radio → motores apagados.</text></svg>

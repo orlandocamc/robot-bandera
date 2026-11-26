@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="1060" viewBox="0 0 1700 1060"><defs><marker id="ar_vbat" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker><marker id="as_vbat" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker><marker id="ar_gnd" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#37474F"/></marker><marker id="as_gnd" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#37474F"/></marker><marker id="ar_v5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#E65100"/></marker><marker id="as_v5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#E65100"/></marker><marker id="ar_v6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6A1B9A"/></marker><marker id="as_v6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6A1B9A"/></marker><marker id="ar_v33" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00897B"/></marker><marker id="as_v33" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00897B"/></marker><marker id="ar_sig" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1565C0"/></marker><marker id="as_sig" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1565C0"/></marker><marker id="ar_uart" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D32"/></marker><marker id="as_uart" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D32"/></marker><marker id="ar_rf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#757575"/></marker><marker id="as_rf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#757575"/></marker><marker id="ar_ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2933"/></marker><marker id="as_ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2933"/></marker><marker id="ar_muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5F6B7A"/></marker><marker id="as_muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5F6B7A"/></marker><marker id="ar_box" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FFFFFF"/></marker><marker id="as_box" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FFFFFF"/></marker><marker id="ar_panel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F4F6F8"/></marker><marker id="as_panel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F4F6F8"/></marker><marker id="ar_mcu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#E8F0FE"/></marker><marker id="as_mcu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#E8F0FE"/></marker><marker id="ar_unused" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9AA5B1"/></marker><marker id="as_unused" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9AA5B1"/></marker></defs><rect x="0" y="0" width="1700" height="1060" fill="#FFFFFF"/>
+<text x="30" y="52" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="32" font-weight="800" fill="#1F2933" text-anchor="start">Robot bandera · distribución de potencia</text>
+<text x="30" y="86" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="19" font-weight="400" fill="#5F6B7A" text-anchor="start">De la batería a cada módulo. Rojo = VBAT (14.8 V), negro = GND; cada cable con su nombre del arnés.</text>
+<rect x="30" y="400" width="200" height="230" rx="12" fill="#FFFFFF" stroke="#C62828" stroke-width="2.5" opacity="1"/>
+<text x="130.0" y="430" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="19" font-weight="700" fill="#1F2933" text-anchor="middle">Batería LiPo 4S</text>
+<text x="130" y="470" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#5F6B7A" text-anchor="middle">Tattu 5200 mAh</text>
+<text x="130" y="490" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#5F6B7A" text-anchor="middle">35C · XT60</text>
+<text x="130" y="510" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#5F6B7A" text-anchor="middle">14.8 V nominal</text>
+<text x="130" y="530" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#5F6B7A" text-anchor="middle">16.8 V llena</text>
+<text x="222" y="456" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="22" font-weight="800" fill="#C62828" text-anchor="end">+</text>
+<text x="222" y="590" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="22" font-weight="800" fill="#37474F" text-anchor="end">−</text>
+<rect x="290" y="410" width="150" height="80" rx="12" fill="#FFFFFF" stroke="#C62828" stroke-width="2.5" opacity="1"/>
+<text x="365.0" y="440" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="17" font-weight="700" fill="#1F2933" text-anchor="middle">Fusible F1</text>
+<text x="365" y="470" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#5F6B7A" text-anchor="middle">ATC 30 A</text>
+<rect x="500" y="410" width="160" height="80" rx="12" fill="#FFFFFF" stroke="#C62828" stroke-width="2.5" opacity="1"/>
+<text x="580.0" y="440" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="17" font-weight="700" fill="#1F2933" text-anchor="middle">Llave</text>
+<text x="580" y="470" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="14" font-weight="400" fill="#5F6B7A" text-anchor="middle">XT60 + puente K0</text>
+<path d="M 230,450 L 290,450" fill="none" stroke="#C62828" stroke-width="3.5" marker-end="url(#ar_vbat)" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="260.0" y="440" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="700" fill="#C62828" text-anchor="middle">P1</text>
+<text x="260.0" y="472" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="12" font-weight="400" fill="#5F6B7A" text-anchor="middle">6 cm</text>
+<path d="M 440,450 L 500,450" fill="none" stroke="#C62828" stroke-width="3.5" marker-end="url(#ar_vbat)" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="470.0" y="440" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="700" fill="#C62828" text-anchor="middle">P3</text>
+<path d="M 660,450 L 820,450" fill="none" stroke="#C62828" stroke-width="3.5" marker-end="url(#ar_vbat)" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="740.0" y="440" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="700" fill="#C62828" text-anchor="middle">P4</text>
+<text x="740.0" y="472" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="12" font-weight="400" fill="#5F6B7A" text-anchor="middle">14 AWG rojo, 30 cm</text>
+<path d="M 230,585 L 820,585" fill="none" stroke="#37474F" stroke-width="3.5" marker-end="url(#ar_gnd)" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="525" y="575" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="700" fill="#1F2933" text-anchor="middle">P2 · 14 AWG negro, 30 cm (sin fusible ni llave)</text>
+<text x="365" y="395" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="13" font-weight="400" fill="#5F6B7A" text-anchor="middle" font-style="italic">5 A en pruebas de banco</text>
+<text x="580" y="520" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="13" font-weight="400" fill="#5F6B7A" text-anchor="middle" font-style="italic">quitar el puente = apagado</text>
+<rect x="820" y="130" width="110" height="900" rx="12" fill="#FFF5F5" stroke="#C62828" stroke-width="2.5" opacity="1"/>
+<text x="875" y="165" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="22" font-weight="800" fill="#1F2933" text-anchor="middle">PD</text>
+<text x="875" y="192" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="13" font-weight="400" fill="#5F6B7A" text-anchor="middle">placa de</text>
+<text x="875" y="208" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="13" font-weight="400" fill="#5F6B7A" text-anchor="middle">distribución</text>
+<path d="M 855,230 L 855,1000" fill="none" stroke="#C62828" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 895,230 L 895,1000" fill="none" stroke="#37474F" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="855" y="1022" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="12" font-weight="700" fill="#C62828" text-anchor="middle">VBAT</text>
+<text x="895" y="1022" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="12" font-weight="700" fill="#37474F" text-anchor="middle">GND</text>
+<text x="875" y="640" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="14" font-weight="700" fill="#1F2933" text-anchor="middle">C1</text>
+<path d="M 930,193 L 1045,193" fill="none" stroke="#C62828" stroke-width="3.5" marker-end="url(#ar_vbat)" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 930,207 L 1045,207" fill="none" stroke="#37474F" stroke-width="3.5" marker-end="url(#ar_gnd)" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="987.5" y="183" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="700" fill="#1F2933" text-anchor="middle">P5</text>
+<text x="987.5" y="229" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="12" font-weight="400" fill="#5F6B7A" text-anchor="middle">14 AWG, 15 cm</text>
+<rect x="1045" y="145" width="230" height="110" rx="12" fill="#FFFFFF" stroke="#1F2933" stroke-width="2.5" opacity="1"/>
+<text x="1160.0" y="175" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="700" fill="#1F2933" text-anchor="middle">BTS7960 izquierdo</text>
+<text x="1160.0" y="202" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="14" font-weight="400" fill="#5F6B7A" text-anchor="middle">B+ / B− · 100 µF</text>
+<text x="1160.0" y="222" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="14" font-weight="400" fill="#5F6B7A" text-anchor="middle">M+ / M− · 100 nF</text>
+<path d="M 1275,193 L 1390,193" fill="none" stroke="#C62828" stroke-width="3.5" marker-end="url(#ar_vbat)" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1275,207 L 1390,207" fill="none" stroke="#37474F" stroke-width="3.5" marker-end="url(#ar_gnd)" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1332.5" y="183" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="700" fill="#1F2933" text-anchor="middle">M+ / M−</text>
+<text x="1332.5" y="229" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="12" font-weight="400" fill="#5F6B7A" text-anchor="middle">PWM 20 kHz</text>
+<rect x="1390" y="155" width="290" height="90" rx="12" fill="#FFFFFF" stroke="#1F2933" stroke-width="2.5" opacity="1"/>
+<text x="1535.0" y="185" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="700" fill="#1F2933" text-anchor="middle">M1 ∥ M2</text>
+<text x="1535.0" y="212" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="14" font-weight="400" fill="#5F6B7A" text-anchor="middle">2 motores en paralelo</text>
+<text x="1535.0" y="231" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="14" font-weight="400" fill="#5F6B7A" text-anchor="middle">Pololu 37D 30:1, 12 V</text>
+<path d="M 930,343 L 1045,343" fill="none" stroke="#C62828" stroke-width="3.5" marker-end="url(#ar_vbat)" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 930,357 L 1045,357" fill="none" stroke="#37474F" stroke-width="3.5" marker-end="url(#ar_gnd)" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="987.5" y="333" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="700" fill="#1F2933" text-anchor="middle">P6</text>
+<text x="987.5" y="379" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="12" font-weight="400" fill="#5F6B7A" text-anchor="middle">14 AWG, 20 cm</text>
+<rect x="1045" y="295" width="230" height="110" rx="12" fill="#FFFFFF" stroke="#1F2933" stroke-width="2.5" opacity="1"/>
+<text x="1160.0" y="325" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="700" fill="#1F2933" text-anchor="middle">BTS7960 derecho</text>
+<text x="1160.0" y="352" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="14" font-weight="400" fill="#5F6B7A" text-anchor="middle">B+ / B− · 100 µF</text>
+<text x="1160.0" y="372" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="14" font-weight="400" fill="#5F6B7A" text-anchor="middle">M+ / M− · 100 nF</text>
+<path d="M 1275,343 L 1390,343" fill="none" stroke="#C62828" stroke-width="3.5" marker-end="url(#ar_vbat)" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1275,357 L 1390,357" fill="none" stroke="#37474F" stroke-width="3.5" marker-end="url(#ar_gnd)" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1332.5" y="333" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="700" fill="#1F2933" text-anchor="middle">M+ / M−</text>
+<text x="1332.5" y="379" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="12" font-weight="400" fill="#5F6B7A" text-anchor="middle">PWM 20 kHz</text>
+<rect x="1390" y="305" width="290" height="90" rx="12" fill="#FFFFFF" stroke="#1F2933" stroke-width="2.5" opacity="1"/>
+<text x="1535.0" y="335" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="700" fill="#1F2933" text-anchor="middle">M3 ∥ M4</text>
+<text x="1535.0" y="362" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="14" font-weight="400" fill="#5F6B7A" text-anchor="middle">2 motores en paralelo</text>
+<text x="1535.0" y="381" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="14" font-weight="400" fill="#5F6B7A" text-anchor="middle">Pololu 37D 30:1, 12 V</text>
+<rect x="1005" y="430" width="675" height="225" rx="14" fill="#FFFAF3" stroke="#E65100" stroke-width="2" stroke-dasharray="9 6" opacity="1"/>
+<text x="1019" y="454" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="16" font-weight="800" fill="#E65100" text-anchor="start">Placa lógica (perforada)</text>
+<path d="M 930,503 L 1020,503" fill="none" stroke="#C62828" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 930,517 L 1020,517" fill="none" stroke="#37474F" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="975.0" y="493" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="700" fill="#1F2933" text-anchor="middle">P7</text>
+<path d="M 1020,503 L 1045,503" fill="none" stroke="#C62828" stroke-width="3.5" marker-end="url(#ar_vbat)" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1020,517 L 1045,517" fill="none" stroke="#37474F" stroke-width="3.5" marker-end="url(#ar_gnd)" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1045" y="468" width="230" height="92" rx="12" fill="#FFFFFF" stroke="#E65100" stroke-width="2.5" opacity="1"/>
+<text x="1160.0" y="498" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="700" fill="#1F2933" text-anchor="middle">Mini560</text>
+<text x="1160.0" y="522" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="14" font-weight="400" fill="#5F6B7A" text-anchor="middle">regulador 5 V (5.13 V)</text>
+<text x="1160.0" y="541" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="14" font-weight="400" fill="#5F6B7A" text-anchor="middle">C5 220 µF</text>
+<path d="M 1275,500 L 1390,500" fill="none" stroke="#E65100" stroke-width="3.5" marker-end="url(#ar_v5)" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1332.5" y="490" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="700" fill="#E65100" text-anchor="middle">+5 V</text>
+<rect x="1390" y="458" width="290" height="115" rx="12" fill="#FFFFFF" stroke="#E65100" stroke-width="2.5" opacity="1"/>
+<text x="1535.0" y="488" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="700" fill="#1F2933" text-anchor="middle">Cargas de 5 V</text>
+<text x="1535.0" y="514" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="14" font-weight="400" fill="#1F2933" text-anchor="middle">Blue Pill (5V) → 3.3 V interno</text>
+<text x="1535.0" y="534" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="14" font-weight="400" fill="#1F2933" text-anchor="middle">→ VCC lógico de los BTS7960</text>
+<text x="1535.0" y="554" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="14" font-weight="400" fill="#1F2933" text-anchor="middle">Receptor FS-iA6B · HC-05</text>
+<path d="M 1020,609 L 1045,609" fill="none" stroke="#C62828" stroke-width="3" marker-end="url(#ar_vbat)" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1045" y="578" width="230" height="62" rx="12" fill="#FFFFFF" stroke="#1F2933" stroke-width="2.5" opacity="1"/>
+<text x="1160.0" y="608" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="700" fill="#1F2933" text-anchor="middle">Divisor 47 k / 10 k</text>
+<text x="1160.0" y="628" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="13" font-weight="400" fill="#5F6B7A" text-anchor="middle">VBAT ÷ 5.7 + 100 nF</text>
+<path d="M 1275,609 L 1390,609" fill="none" stroke="#1565C0" stroke-width="3.5" marker-end="url(#ar_sig)" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1332.5" y="599" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="700" fill="#1565C0" text-anchor="middle">≤ 2.95 V</text>
+<rect x="1390" y="584" width="290" height="50" rx="12" fill="#FFFFFF" stroke="#9AA5B1" stroke-width="2.5" stroke-dasharray="7 5" opacity="1"/>
+<text x="1535.0" y="614" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="700" fill="#1F2933" text-anchor="middle">PA1 (ADC) · sin usar</text>
+<path d="M 1020,503 L 1020,609" fill="none" stroke="#C62828" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1020" cy="503" r="5" fill="#C62828"/>
+<path d="M 930,773 L 1045,773" fill="none" stroke="#C62828" stroke-width="3.5" marker-end="url(#ar_vbat)" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 930,787 L 1045,787" fill="none" stroke="#37474F" stroke-width="3.5" marker-end="url(#ar_gnd)" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="987.5" y="763" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="700" fill="#1F2933" text-anchor="middle">P8</text>
+<text x="987.5" y="809" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="12" font-weight="400" fill="#5F6B7A" text-anchor="middle">20 AWG, 10 cm</text>
+<rect x="1045" y="730" width="230" height="100" rx="12" fill="#FFFFFF" stroke="#6A1B9A" stroke-width="2.5" opacity="1"/>
+<text x="1160.0" y="760" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="700" fill="#1F2933" text-anchor="middle">XL4015 #1</text>
+<text x="1160.0" y="784" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="14" font-weight="400" fill="#5F6B7A" text-anchor="middle">ajustado a 6.03 V</text>
+<text x="1160.0" y="804" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="14" font-weight="400" fill="#5F6B7A" text-anchor="middle">1000 µF a la salida</text>
+<path d="M 1275,780 L 1390,780" fill="none" stroke="#6A1B9A" stroke-width="3.5" marker-end="url(#ar_v6)" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1332.5" y="770" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="700" fill="#6A1B9A" text-anchor="middle">+6 V (P10)</text>
+<text x="1332.5" y="802" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="12" font-weight="400" fill="#5F6B7A" text-anchor="middle">cinta amarilla</text>
+<rect x="1390" y="717.0" width="290" height="126" rx="12" fill="#FFFFFF" stroke="#6A1B9A" stroke-width="2.5" opacity="1"/>
+<text x="1535.0" y="747.0" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="700" fill="#1F2933" text-anchor="middle">Servos del brazo</text>
+<text x="1535.0" y="775.0" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="14" font-weight="400" fill="#1F2933" text-anchor="middle">J1 hombro · 1501MG</text>
+<text x="1535.0" y="797.0" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="14" font-weight="400" fill="#1F2933" text-anchor="middle">J2 codo · MG996R</text>
+<text x="1535.0" y="819.0" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="14" font-weight="400" fill="#1F2933" text-anchor="middle">J3 pinza · MG90S</text>
+<path d="M 930,933 L 1045,933" fill="none" stroke="#C62828" stroke-width="3.5" marker-end="url(#ar_vbat)" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 930,947 L 1045,947" fill="none" stroke="#37474F" stroke-width="3.5" marker-end="url(#ar_gnd)" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="987.5" y="923" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="700" fill="#1F2933" text-anchor="middle">P9</text>
+<text x="987.5" y="969" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="12" font-weight="400" fill="#5F6B7A" text-anchor="middle">20 AWG, 20 cm</text>
+<rect x="1045" y="890" width="230" height="100" rx="12" fill="#FFFFFF" stroke="#6A1B9A" stroke-width="2.5" opacity="1"/>
+<text x="1160.0" y="920" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="700" fill="#1F2933" text-anchor="middle">XL4015 #2</text>
+<text x="1160.0" y="944" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="14" font-weight="400" fill="#5F6B7A" text-anchor="middle">ajustado a 6.03 V</text>
+<text x="1160.0" y="964" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="14" font-weight="400" fill="#5F6B7A" text-anchor="middle">1000 µF a la salida</text>
+<path d="M 1275,940 L 1390,940" fill="none" stroke="#6A1B9A" stroke-width="3.5" marker-end="url(#ar_v6)" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1332.5" y="930" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="700" fill="#6A1B9A" text-anchor="middle">+6 V (P11)</text>
+<text x="1332.5" y="962" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="12" font-weight="400" fill="#5F6B7A" text-anchor="middle">cinta morada</text>
+<rect x="1390" y="901.0" width="290" height="78" rx="12" fill="#FFFFFF" stroke="#6A1B9A" stroke-width="2.5" opacity="1"/>
+<text x="1535.0" y="931.0" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="700" fill="#1F2933" text-anchor="middle">Servo de la rampa</text>
+<text x="1535.0" y="959.0" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="14" font-weight="400" fill="#1F2933" text-anchor="middle">J4 · DS3225</text>
+<rect x="30" y="700" width="740" height="330" rx="12" fill="#F4F6F8" stroke="#D5DBE1" stroke-width="1.5" opacity="1"/>
+<text x="50" y="735" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="19" font-weight="800" fill="#1F2933" text-anchor="start">Notas</text>
+<text x="50" y="770" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="16" font-weight="400" fill="#1F2933" text-anchor="start">• Tierra común: todos los GND se juntan en la PD y en la placa lógica.</text>
+<text x="50" y="798" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="16" font-weight="400" fill="#1F2933" text-anchor="start">• El fusible va junto al conector de la batería: protege todo el arnés.</text>
+<text x="50" y="826" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="16" font-weight="400" fill="#1F2933" text-anchor="start">• Los drivers toman VBAT directo; el duty máximo (70 %) limita</text>
+<text x="66" y="854" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="16" font-weight="400" fill="#1F2933" text-anchor="start">el promedio de los motores a ≈ 12 V (batería llena).</text>
+<text x="50" y="882" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="16" font-weight="400" fill="#1F2933" text-anchor="start">• Servos con fuente propia (XL4015) para que sus picos de corriente</text>
+<text x="66" y="910" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="16" font-weight="400" fill="#1F2933" text-anchor="start">no tiren el 5 V de la Blue Pill.</text>
+<text x="50" y="938" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="16" font-weight="400" fill="#1F2933" text-anchor="start">• El ST-Link y el CP2102 se conectan sin su pin de 3.3 V / 5 V</text>
+<text x="66" y="966" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="16" font-weight="400" fill="#1F2933" text-anchor="start">cuando la batería está puesta (solo datos y GND).</text>
+<text x="50" y="994" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="16" font-weight="400" fill="#1F2933" text-anchor="start">• Cables de potencia en 14 AWG; derivaciones en 20 AWG.</text></svg>
