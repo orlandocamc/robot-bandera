@@ -152,6 +152,9 @@ def corral():
     corte = prisma_xy([(150.0, -YO - 60.0), (196.0 + 60.0, -YO - 60.0), (196.0, -YO), (150.0, -YO)],
                       z_p0 - 1.0, z_p1 + 1.0)
     sop -= corte
+    # el puente empieza donde ya hay poste detras (borde a 45 grados x = z + 109.6): asi no arranca
+    # en el aire al imprimir el corral parado sobre el respaldo
+    sop -= prisma_xz([(150.0, 40.4), (259.6, 150.0), (150.0, 150.0)], Y_PLACA0 - 1.0, -YO + 0.01)
     # ventana del cuerpo y barrenos de las orejas (piloto 2.8 para autorroscante M3)
     # ventana abierta hacia arriba (+X): sin puente de 41 mm que imprimir en el aire
     sop -= caja(xw0, X_PIV + 18.0 + 1.0, Y_PLACA0 - 1.0, Y_PLACA1 + 1.0, zw0, zw1)
