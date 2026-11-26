@@ -146,7 +146,7 @@ def corral():
     zw0, zw1 = Z_SV0 - 0.3, Z_SV1 + 0.3
     z_p0, z_p1 = Z_SV_C - SV_G / 2 - 8.0, Z_SV_C + SV_G / 2 + 8.0
     placa = caja(214.0, X_PIV + 18.0, Y_PLACA0, Y_PLACA1, z_p0, z_p1)
-    puente = caja(196.0, 216.0, Y_PLACA0, -YO + 0.01, z_p0, z_p1)
+    puente = caja(196.0, 221.0, Y_PLACA0, -YO + 0.01, z_p0, z_p1)   # 221: traslapa la placa (antes quedaba suelta)
     sop = placa + puente
     # chaflan de impresion: nada por debajo de la recta x = 196 + (-YO - y) (45 grados)
     corte = prisma_xy([(150.0, -YO - 60.0), (196.0 + 60.0, -YO - 60.0), (196.0, -YO), (150.0, -YO)],
