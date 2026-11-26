@@ -153,7 +153,8 @@ def corral():
                       z_p0 - 1.0, z_p1 + 1.0)
     sop -= corte
     # ventana del cuerpo y barrenos de las orejas (piloto 2.8 para autorroscante M3)
-    sop -= caja(xw0, xw1, Y_PLACA0 - 1.0, Y_PLACA1 + 1.0, zw0, zw1)
+    # ventana abierta hacia arriba (+X): sin puente de 41 mm que imprimir en el aire
+    sop -= caja(xw0, X_PIV + 18.0 + 1.0, Y_PLACA0 - 1.0, Y_PLACA1 + 1.0, zw0, zw1)
     for dz in (-SV_G / 2, SV_G / 2):
         for dx in (-SV_H / 2, SV_H / 2):
             sop -= cil_y(X_PIV + dx, Z_SV_C + dz, 1.4, Y_PLACA0 - 1.0, Y_PLACA1 + 1.0)
