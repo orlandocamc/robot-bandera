@@ -20,7 +20,8 @@ otoño 2026.
 *Modelo 3D de la versión torneo (colores ilustrativos). El modelo completo está en
 [`hardware/modelo/robot_bandera_torneo.stl`](hardware/modelo/robot_bandera_torneo.stl) (GitHub lo
 muestra en 3D) y en un visor interactivo de un solo archivo:
-[`docs/visor/visor.html`](docs/visor/visor.html) (descárgalo y ábrelo en el navegador).*
+[`docs/visor/visor.html`](docs/visor/visor.html) (descárgalo y ábrelo en el navegador). Su botón
+«Cómo armarlo» anima el montaje del corral, la compuerta, el servo y la tapa paso a paso.*
 
 ---
 
@@ -121,6 +122,7 @@ firmware/
 hardware/
   cad/        generadores en Python: piezas del torneo, ensamble completo, placas de aluminio, aislante
   stl/        corral, anclaje, compuerta, tapa (orientados para imprimir) y lámina aislante
+  camas/      camas de impresión .3mf ya acomodadas (256 × 256 mm)
   dxf/        cubierta y charola de aluminio (capa CORTE y versión completa con referencias)
   modelo/     ensamble completo en GLB (con colores) y STL
 docs/
@@ -143,6 +145,7 @@ ST-Link V2. No usa HAL ni headers del fabricante: solo direcciones de registros 
 pip install manifold3d trimesh numpy ezdxf shapely matplotlib
 cd hardware/cad
 python3 piezas.py ../stl                   # corral, anclaje, compuerta y tapa
+python3 camas.py ../camas                  # camas .3mf para Bambu Studio
 python3 ensamble_final.py ../modelo        # ensamble GLB + STL
 python3 checar.py                          # revisión de interferencias de la compuerta
 cd ../dxf && python3 ../cad/placas_aluminio.py

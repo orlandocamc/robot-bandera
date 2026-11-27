@@ -53,7 +53,8 @@ SV_OREJA = (27.75, 31.12)                  # base -> caras de la oreja
 SV_G, SV_H = 48.5, 9.74                    # barrenos de orejas
 SV_EJE_EXT = 9.4                           # eje -> extremo del cuerpo
 SV_HORN_TOP = 48.55                        # base -> cara superior del horn
-Y_HORN = -Y_BRAZO1                         # -77: cara del horn = cara exterior del brazo derecho
+Y_HORN = -Y_BRAZO1                         # -79: cara del horn = fondo del bolsillo del brazo derecho
+Y_BOLSILLO = Y_HORN - 2.0                  # -81: cara exterior del brazo derecho (bolsillo de 2 mm)
 Y_SV_BASE = Y_HORN - SV_HORN_TOP           # -125.55
 Y_OREJA0, Y_OREJA1 = Y_SV_BASE + SV_OREJA[0], Y_SV_BASE + SV_OREJA[1]  # -97.8, -94.43
 Z_SV1 = Z_PIV + SV_EJE_EXT                 # 104.4 extremo de arriba del cuerpo
@@ -190,7 +191,8 @@ def compuerta(theta_deg=0.0):
     r_boss = 11.0
     s = None
     for sg in (+1, -1):
-        y0, y1 = (Y_BRAZO0, Y_BRAZO1) if sg > 0 else (-Y_BRAZO1, -Y_BRAZO0)
+        # el brazo derecho (lado del servo) es 2 mm mas grueso hacia afuera: ahi va el bolsillo del horn
+        y0, y1 = (Y_BRAZO0, Y_BRAZO1) if sg > 0 else (Y_BOLSILLO, -Y_BRAZO0)
         brazo = caja(X_COMP0, X_COMP1, y0, y1, Z_BARRA_BAJA[0], Z_PIV)
         brazo += cil_y(X_PIV, Z_PIV, r_boss, y0, y1)
         s = brazo if s is None else s + brazo
@@ -198,16 +200,21 @@ def compuerta(theta_deg=0.0):
         s += caja(X_COMP0, X_COMP1, -Y_BRAZO1, Y_BRAZO1, z0, z1)
     # pivote izquierdo: barreno M3 pasado
     s -= cil_y(X_PIV, Z_PIV, 1.7, Y_BRAZO0 - 1.0, Y_BRAZO1 + 1.0)
-    # lado del servo: ranura para el brazo de aluminio del horn (7.8 de ancho, cara y = -77),
-    # 2 mm de profundidad, hacia abajo (a lo largo del brazo), barreno central de 7 para la
-    # cabeza del tornillo del horn y M3 pasado a 20.69 mm del centro
-    ranura = caja(X_PIV - 4.15, X_PIV + 4.15, -Y_BRAZO1 - 1.0, -Y_BRAZO1 + 2.0, Z_PIV - 30.0, Z_PIV)
-    ranura += cil_y(X_PIV, Z_PIV, 7.3, -Y_BRAZO1 - 1.0, -Y_BRAZO1 + 2.0)
-    s -= ranura
-    s -= cil_y(X_PIV, Z_PIV, 3.5, -Y_BRAZO1 - 1.0, -Y_BRAZO0 + 1.0)
-    s -= cil_y(X_PIV, Z_PIV - 20.69, 1.7, -Y_BRAZO1 - 1.0, -Y_BRAZO0 + 1.0)
+    # lado del servo: bolsillo de 2 mm con la forma del horn de aluminio 25T (cubo de 14, brazo de
+    # 7.8 hasta 24.37 mm): el horn entra encajado y su cara apoya plana en el fondo (y = Y_HORN).
+    # Barreno central de 7 para la cabeza del tornillo del horn.
+    bols = cil_y(X_PIV, Z_PIV, 7.25, Y_BOLSILLO - 1.0, Y_HORN)
+    bols += caja(X_PIV - 4.15, X_PIV + 4.15, Y_BOLSILLO - 1.0, Y_HORN, Z_PIV - 24.37, Z_PIV)
+    bols += cil_y(X_PIV, Z_PIV - 24.37, 4.15, Y_BOLSILLO - 1.0, Y_HORN)
+    s -= bols
+    s -= cil_y(X_PIV, Z_PIV, 3.5, Y_BOLSILLO - 1.0, -Y_BRAZO0 + 1.0)
+    # dos M3x8 al horn (sus barrenos roscados a 20.69 y 24.37 mm) con la cabeza metida 3.5 mm en la
+    # cara de adentro: el brazo queda a 1 mm del poste, una cabeza saliente chocaria al cerrar
+    for r in (20.69, 24.37):
+        s -= cil_y(X_PIV, Z_PIV - r, 1.7, Y_BOLSILLO - 1.0, -Y_BRAZO0 + 1.0)
+        s -= cil_y(X_PIV, Z_PIV - r, 3.25, -Y_BRAZO0 - 3.5, -Y_BRAZO0 + 1.0)
     # todo plano entre X_COMP0 y X_COMP1 para imprimirla acostada
-    s = s ^ caja(X_COMP0, X_COMP1, -Y_BRAZO1 - 1.0, Y_BRAZO1 + 1.0, 0.0, Z_PIV + 20.0)
+    s = s ^ caja(X_COMP0, X_COMP1, Y_BOLSILLO - 1.0, Y_BRAZO1 + 1.0, 0.0, Z_PIV + 20.0)
     if theta_deg:
         # giro alrededor del eje paralelo a Y por (X_PIV, Z_PIV): de -Z hacia +X
         s = s.translate([-X_PIV, 0.0, -Z_PIV]).rotate([0.0, -theta_deg, 0.0]).translate([X_PIV, 0.0, Z_PIV])
@@ -215,7 +222,7 @@ def compuerta(theta_deg=0.0):
 
 
 # ---------------------------------------------------------------- tapa de la electronica
-TAPA_X0, TAPA_X1 = -124.0, 57.0
+TAPA_X0, TAPA_X1 = -124.0, 62.0   # 62: la pared delantera libra el avellanado de la oreja (55, 60)
 TAPA_Y = 102.0
 TAPA_PARED = 2.5
 TAPA_TOP = 130.0
@@ -231,9 +238,12 @@ def tapa():
         s += prisma_xz([(TAPA_X0 + 0.1, Z_CUB), (-104.0, Z_CUB), (-104.0, zt), (TAPA_X0 + 0.1, zt + 19.9)],
                        y - 7.0, y + 7.0)
         s -= cil_z(-110.0, y, 1.7, Z_CUB - 1.0, zt + 30.0)
+        # avellanado y paso por el techo: el tornillo y la llave Allen entran desde arriba (M3x12)
+        s -= cil_z(-110.0, y, 3.6, Z_CUB + 6.0, TAPA_TOP + 1.0)
     # oreja adelante (55, 60), pegada a la pared delantera
     s += prisma_xz([(49.0, Z_CUB), (TAPA_X1 - 0.1, Z_CUB), (TAPA_X1 - 0.1, zt + 8.0), (49.0, zt)], 53.0, 67.0)
     s -= cil_z(55.0, 60.0, 1.7, Z_CUB - 1.0, zt + 30.0)
+    s -= cil_z(55.0, 60.0, 3.6, Z_CUB + 6.0, TAPA_TOP + 1.0)
     # columna en (0, -31): tornillo desde arriba por un pozo de 7
     s += cil_z(0.0, -31.0, 6.0, Z_CUB, TAPA_TOP - 0.5)
     s -= cil_z(0.0, -31.0, 3.6, Z_CUB + 6.0, TAPA_TOP + 1.0)

@@ -28,6 +28,26 @@
   button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
   button.principal { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: 600; }
   button[aria-pressed="true"]:not(.principal) { background: var(--ink); color: #fff; border-color: var(--ink); }
+  #armado { position: fixed; left: 0; right: 0; bottom: 0; padding: 0 8px calc(8px + env(safe-area-inset-bottom)); }
+  #armado .tarjeta { position: relative; max-width: 560px; margin: 0 auto; background: #fffffff0; border: 1px solid var(--line);
+                     border-radius: 16px; padding: 12px 14px 10px; box-shadow: 0 8px 28px #0000001f;
+                     backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
+  @media (min-width: 760px) { #armado { left: 16px; right: auto; bottom: 16px; width: 380px; padding: 0; } }
+  #a-puntos { display: flex; gap: 3px; margin: 0 34px 8px 0; }
+  #a-puntos span { flex: 1; height: 3px; border-radius: 2px; background: var(--line); }
+  #a-puntos span.hecho { background: var(--accent); }
+  #a-num { font-size: 11px; font-weight: 600; color: var(--ink-2); text-transform: uppercase; letter-spacing: 0.04em; }
+  #a-titulo { margin: 2px 0 4px; font-size: 17px; font-weight: 650; letter-spacing: -0.01em; }
+  #a-texto { margin: 0; font-size: 13.5px; line-height: 1.45; }
+  #a-necesitas { margin: 8px 0 0; font-size: 12px; line-height: 1.4; color: var(--ink-2); background: #f1f3f6;
+                 border-radius: 8px; padding: 6px 8px; }
+  #armado .fila { margin-top: 10px; flex-wrap: nowrap; }
+  #armado .fila button { flex: 1; }
+  #a-salir { position: absolute; top: 6px; right: 6px; width: 32px; height: 32px; min-height: 0; padding: 0;
+             font-size: 18px; line-height: 1; border: none; background: transparent; color: var(--ink-2); }
+  button:disabled { opacity: 0.4; cursor: default; }
+  body.armando header, body.armando .barra { display: none; }
+  body.render #armado { display: none; }
   .nota { font-size: 11px; color: var(--ink-2); text-align: center; }
   #estado { position: fixed; inset: 0; display: grid; place-items: center; font-size: 14px; color: var(--ink-2); }
   body.listo #estado { display: none; }
@@ -40,11 +60,12 @@
 <div id="estado">Cargando el modelo…</div>
 <header>
   <h1>Robot bandera · versión torneo</h1>
-  <p>STM32F103, 4WD con BTS7960 y chasis de aluminio. El corral al frente captura el cubo de 8 cm y la compuerta, movida por un DS3225, lo encierra.</p>
+  <p>STM32F103, 4WD con BTS7960 y chasis de aluminio. El corral al frente captura el cubo de 8 cm y la compuerta, movida por un DS3225, lo encierra. «Cómo armarlo» enseña el montaje paso a paso.</p>
 </header>
 <div class="barra">
   <div class="fila">
-    <button id="b-compuerta" class="principal" aria-pressed="false">Abrir compuerta</button>
+    <button id="b-armar" class="principal">Cómo armarlo</button>
+    <button id="b-compuerta" aria-pressed="false">Abrir compuerta</button>
     <button id="b-tapa" aria-pressed="false">Ver electrónica</button>
     <button id="b-giro" aria-pressed="true">Girar solo</button>
   </div>
@@ -56,6 +77,21 @@
     <button data-vista="atras">Atrás</button>
   </div>
   <div class="nota">Arrastra para girar · pellizca o usa la rueda para acercar · colores ilustrativos</div>
+</div>
+<div id="armado" hidden role="region" aria-label="Armado paso a paso">
+  <div class="tarjeta">
+    <div id="a-puntos" aria-hidden="true"></div>
+    <button id="a-salir" aria-label="Salir del armado">✕</button>
+    <div id="a-num">Paso 1</div>
+    <h2 id="a-titulo"></h2>
+    <p id="a-texto"></p>
+    <p id="a-necesitas" hidden></p>
+    <div class="fila">
+      <button id="a-ant">‹ Anterior</button>
+      <button id="a-rep">Repetir</button>
+      <button id="a-sig" class="principal">Siguiente ›</button>
+    </div>
+  </div>
 </div>
 <script>if (new URLSearchParams(location.search).has('render')) document.body.classList.add('render');</script>
 <script>window.GLB_B64 = "__GLB__";</script>

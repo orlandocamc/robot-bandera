@@ -23,10 +23,13 @@ Marco del robot: X adelante, Y izquierda, Z arriba, mm; x = 0 en el travesaño c
 - **Compuerta:** dos brazos de 8 mm por fuera de las paredes y dos barras (z 12–26 y 48–58). Gira sobre
   el eje (x 234.5, z 95): colgada = cerrada (las barras quedan a 0.5 mm de las puntas de las paredes),
   hacia adelante y arriba = abierta.
-- **DS3225:** en un soporte del lado derecho, por fuera, con el eje hacia el corral. El horn de aluminio
-  entra en una ranura de 2 mm del brazo derecho y se atornilla en su barreno roscado a 20.69 mm del centro.
-- **Tapa:** 181 × 204 mm, 43.5 mm de alto sobre la cubierta, paredes de 2.5 mm, ventilación sobre la
+- **DS3225:** en un soporte del lado derecho, por fuera, con el eje hacia el corral. El brazo derecho de
+  la compuerta mide 10 mm y trae un bolsillo de 2 mm con la forma del horn de aluminio 25T: el horn entra
+  encajado y se atornilla desde adentro con 2 × M3×8 a sus barrenos de 20.69 y 24.37 mm. Las cabezas
+  quedan 3.5 mm metidas porque el brazo pasa a 1 mm del poste del corral.
+- **Tapa:** 186 × 204 mm, 43.5 mm de alto sobre la cubierta, paredes de 2.5 mm, ventilación sobre la
   placa lógica y el regulador, ranura para las antenas del receptor y salida para el cable del servo.
+  Sus 4 tornillos entran desde arriba por pozos de 7.2 mm (llave Allen incluida).
 - Largo total del robot ≈ 381 mm; ancho 269 mm (llantas).
 
 ## Impresión
@@ -38,29 +41,43 @@ PETG, 4 paredes, 5 capas arriba y 4 abajo, 40 % gyroid, sin soportes. Los STL de
 |---|---|---|
 | `corral.stl` | parado sobre el respaldo (las pendientes están a 45°) | 192 g |
 | `anclaje.stl` | acostado de lado | 65 g |
-| `compuerta.stl` | acostada | 73 g |
-| `tapa.stl` | con el techo en la cama | 221 g |
+| `compuerta.stl` | acostada | 76 g |
+| `tapa.stl` | con el techo en la cama | 226 g |
 
-Con el relleno quedan en ≈ 60–70 % de esa masa. Corral, compuerta y anclaje caben juntos en una cama de
-256 × 256 mm (Bambu Lab A1).
+Con el relleno quedan en ≈ 60–70 % de esa masa. Las camas ya acomodadas para 256 × 256 mm (Bambu Lab A1)
+están en [`hardware/camas/`](../hardware/camas) y salen de [`camas.py`](../hardware/cad/camas.py):
+`cama1_corral_compuerta_anclaje`, `cama2_tapa` y `cama3_compuerta` (para reimprimir solo la compuerta).
 
 ## Armado
 
-1. Quitar brazo, torre y rampa (el soporte del servo de la rampa estorba al respaldo del corral).
-2. Dos tuercas T en la ranura delantera del travesaño delantero, a y = ±22 mm.
-3. Corral contra el frente del marco y anclaje por dentro: 2 × M3×12 a esas tuercas T, 2 × M3×12 con
-   tuerca abajo (y ±40, z 30) y 3 × M3×12 verticales por el anclaje y la cubierta a las tuercas T de
-   (110, −31), (110, −4) y (110, 35).
-4. DS3225 por la ventana del soporte, desde afuera, con el eje hacia el corral: 4 × M3×10 autorroscantes
-   en las orejas.
-5. Grabar `robot_torneo.c`, prender con el switch en CERRADA y poner el horn.
-6. Compuerta: brazo izquierdo al poste con M3×20–30 y tuerca de nylon (que gire libre); brazo derecho sobre
-   el horn, con un M3×10 al barreno de 20.69 mm.
-7. Calibrar `COMPUERTA_CERRADA_US` (las barras apenas tocan las puntas, sin que el servo zumbe fuerte) y
-   `COMPUERTA_ABIERTA_US` (~150°). Si al abrir gira hacia el corral, intercambiar los dos valores.
-8. Tapa: 3 × M3×12 en las orejas y 1 × M3×12 por el pozo de la columna central.
+El visor 3D ([`docs/visor/visor.html`](visor/visor.html), botón «Cómo armarlo», o `visor.html#armar`)
+anima estos mismos pasos.
 
-**Tornillería:** M3×12 ×11, M3×10 ×5, M3×20–30 ×1 con tuerca de nylon, tuercas M3 ×2, tuercas T ×2.
+1. Quitar brazo, torre y rampa. Dos tuercas T en la ranura del frente del travesaño delantero, a
+   y = ±22 mm. Bajo la cubierta, en la ranura de arriba, deben quedar 3 en y = −31, −4 y +35.
+2. Corral con el respaldo contra el frente del marco, centrado.
+3. Anclaje por dentro: la pata vertical pegada al respaldo, la horizontal sobre la cubierta.
+4. 2 × M3×14 al frente (a las tuercas T), 2 × M3×12 con tuerca por detrás del respaldo (y ±40, z 30) y
+   3 × M3×12 verticales a las tuercas T de arriba (M3×10 si la cubierta es de 2 mm).
+5. En la mesa: horn de aluminio en el bolsillo del brazo derecho de la compuerta, apuntando a lo largo del
+   brazo; 2 × M3×8 desde adentro.
+6. Compuerta colgada por fuera del corral; lado izquierdo M3×20 por el brazo y el poste con tuerca de
+   nylon por dentro, apretada lo justo para que gire sin juego.
+7. Grabar `robot_torneo.c`, conectar el DS3225, prender con el switch en CERRADA y apagar. Con la compuerta
+   colgada, meter el servo por la ventana del soporte desde afuera hasta que el estriado entre en el horn;
+   4 × M3×10 autorroscantes en las orejas. El tornillo central del horn no hace falta: la compuerta no
+   deja que el horn se salga del estriado.
+8. Calibrar `COMPUERTA_CERRADA_US` (las barras apenas tocan las puntas, sin que el servo zumbe fuerte) y
+   `COMPUERTA_ABIERTA_US` (~150°). Si al abrir gira hacia el corral, intercambiar los dos valores.
+9. Tapa: quitar los tornillos de la cubierta que quedan bajo sus 4 orejas, en (−110, ±30), (55, 60) y
+   (0, −31), y atornillarla desde arriba a esas mismas tuercas T con tornillos 6 mm más largos que los que
+   salieron (M3×14 con cubierta de 3 mm).
+
+Largos revisados en el modelo: cada tornillo a tuerca T pasa toda la tuerca sin tocar el fondo de la
+ranura (≈ 6 mm bajo la cara del perfil).
+
+**Tornillería:** M3×14 ×6, M3×12 ×5, M3×10 autorroscante ×4, M3×8 ×2, M3×20 ×1, tuercas M3 ×2,
+tuerca de nylon M3 ×1, tuercas T M3 ×2 (×5 si faltan las de arriba).
 
 ## Notas de diagnóstico
 

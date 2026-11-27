@@ -24,7 +24,8 @@ from trimesh.visual.material import PBRMaterial
 from piezas import (caja, cil_x, cil_y, cil_z, corral, anclaje, compuerta, tapa,
                     Z_PERFIL0, Z_PERFIL1, Z_CUB, RUEDA_R, RUEDA_X, RUEDA_Y0, RUEDA_Y1,
                     X_PIV, Z_PIV, SV_B, SV_C, SV_D, Y_SV_BASE, Y_OREJA0, Y_OREJA1, Z_SV0, Z_SV1,
-                    Z_SV_C, Y_HORN, Y_BRAZO1, TORN_CUB, ANC_TOP, X_ANC1)
+                    Z_SV_C, Y_HORN, Y_BRAZO1, TORN_CUB, ANC_TOP, X_ANC1,
+                    TORN_FRENTE, TORN_ABAJO, X_RESP0, SV_H, SV_G, YI, Y_BRAZO0)
 
 Z_CUB0 = Z_PERFIL1                     # cara de abajo de la cubierta
 Z_CHAROLA1 = Z_PERFIL0 - 40.0          # 23.45: cara de arriba de la charola (separadores de 40)
@@ -119,7 +120,8 @@ def marco():
 def cubierta():
     c = caja_r(-120.0, 120.0, -100.0, 100.0, Z_CUB0, Z_CUB, 5.0)
     # huecos que quedan fuera de la tapa: ninguno grande; barrenos de fijación de la cubierta
-    for x, y in [(110, 35), (-110, 30), (-110, -30), (-55, 60), (-55, -60), (55, 60)]:
+    for x, y in [(110, 35), (-110, 30), (-110, -30), (-55, 60), (-55, -60), (55, 60),
+                 (0, -31), (0, -21), (110, -31), (110, -4), (64, -60), (88, -60), (0, 12), (0, 44)]:
         c -= cil_z(x, y, 1.7, Z_CUB0 - 1, Z_CUB + 1, 20)
     return c
 
@@ -231,16 +233,86 @@ def llanta(xs, sg):
 def ds3225():
     cuerpo = caja(X_PIV - SV_B / 2, X_PIV + SV_B / 2, Y_SV_BASE, Y_SV_BASE + SV_C, Z_SV0, Z_SV1)
     orejas = caja(X_PIV - SV_B / 2, X_PIV + SV_B / 2, Y_OREJA0, Y_OREJA1, Z_SV_C - SV_D / 2, Z_SV_C + SV_D / 2)
+    for dx in (-SV_H / 2, SV_H / 2):
+        for dz in (-SV_G / 2, SV_G / 2):
+            orejas -= cil_y(X_PIV + dx, Z_SV_C + dz, 2.2, Y_OREJA0 - 1.0, Y_OREJA1 + 1.0, 16)
     eje = cil_y(X_PIV, Z_PIV, 3.0, Y_SV_BASE + SV_C, Y_HORN - 6.0, 24)
     return cuerpo + orejas + eje
 
 
 def horn_local():
-    """Horn de aluminio 25T, en coordenadas con el eje de la compuerta en el origen (x, z) = 0."""
-    hub = cil_y(0.0, 0.0, 7.0, Y_HORN - 6.05, Y_HORN - 2.0, 48)
-    brazo = caja(-3.9, 3.9, Y_HORN - 2.0, Y_HORN, -26.0, 0.0) + cil_y(0.0, -26.0, 3.9, Y_HORN - 2.0, Y_HORN, 32)
-    tornillo = cil_y(0.0, -20.69, 2.7, Y_HORN + 8.0, Y_HORN + 9.5, 16)    # cabeza M3 del otro lado
-    return hub + brazo, tornillo
+    """Horn de aluminio 25T, en coordenadas con el eje de la compuerta en el origen (x, z) = 0.
+    Cara de arriba en Y_HORN; brazo de 3.92 y cubo de 6.05 hacia el servo; apunta hacia -Z."""
+    hub = cil_y(0.0, 0.0, 7.0, Y_HORN - 6.05, Y_HORN, 48)
+    brazo = caja(-3.9, 3.9, Y_HORN - 3.92, Y_HORN, -24.37, 0.0) + cil_y(0.0, -24.37, 3.9, Y_HORN - 3.92, Y_HORN, 32)
+    for r in (20.69, 24.37):
+        brazo -= cil_y(0.0, -r, 1.25, Y_HORN - 5.0, Y_HORN + 1.0, 16)
+    return hub + brazo
+
+
+def tornillo(p, eje, largo, r_cab=2.75, h_cab=3.0, seg=20):
+    """M3 de cabeza cilindrica: la cabeza apoya en p y el cuerpo sale hacia 'eje' (+-x, +-y, +-z)."""
+    x, y, z = p
+    k = int(np.argmax(np.abs(eje))); sg = 1.0 if eje[k] > 0 else -1.0
+    a0, a1 = sorted([p[k] - sg * h_cab, p[k]])
+    b0, b1 = sorted([p[k], p[k] + sg * largo])
+    if k == 0:
+        return cil_x(y, z, r_cab, a0, a1, seg) + cil_x(y, z, 1.45, b0, b1, 12)
+    if k == 1:
+        return cil_y(x, z, r_cab, a0, a1, seg) + cil_y(x, z, 1.45, b0, b1, 12)
+    return cil_z(x, y, r_cab, a0, a1, seg) + cil_z(x, y, 1.45, b0, b1, 12)
+
+
+def tuerca(p, eje, alto=2.4):
+    """Tuerca hexagonal M3 (5.5 entre caras) con su cara de apoyo en p, creciendo hacia 'eje'."""
+    x, y, z = p
+    k = int(np.argmax(np.abs(eje))); sg = 1.0 if eje[k] > 0 else -1.0
+    a0, a1 = sorted([p[k], p[k] + sg * alto])
+    r = 5.5 / np.sqrt(3.0)
+    if k == 0:
+        t = cil_x(y, z, r, a0, a1, 6) - cil_x(y, z, 1.5, a0 - 1, a1 + 1, 12)
+    elif k == 1:
+        t = cil_y(x, z, r, a0, a1, 6) - cil_y(x, z, 1.5, a0 - 1, a1 + 1, 12)
+    else:
+        t = cil_z(x, y, r, a0, a1, 6) - cil_z(x, y, 1.5, a0 - 1, a1 + 1, 12)
+    return t
+
+
+def tuerca_t_arriba(x, y, a_lo_largo):
+    """Tuerca T en la ranura de arriba de un perfil (bajo los labios, z 78.4 a 81.6)."""
+    if a_lo_largo == "y":
+        return caja(x - 2.9, x + 2.9, y - 5.0, y + 5.0, 78.4, 81.6) - cil_z(x, y, 1.5, 77, 83, 12)
+    return caja(x - 5.0, x + 5.0, y - 2.9, y + 2.9, 78.4, 81.6) - cil_z(x, y, 1.5, 77, 83, 12)
+
+
+def montaje():
+    """Tornilleria y tuercas del montaje de la version torneo (marco del robot)."""
+    m = {}
+    zf = 73.45
+    m["tuercas_t_frente"] = sum_m([caja(114.6, 118.2, y - 5.0, y + 5.0, zf - 2.9, zf + 2.9) - cil_x(y, zf, 1.5, 113, 119, 12)
+                                  for y, _ in TORN_FRENTE])
+    m["tornillos_frente"] = sum_m([tornillo((X_ANC1, y, z), (-1, 0, 0), 14.0) for y, z in TORN_FRENTE])
+    m["tornillos_abajo"] = sum_m([tornillo((X_ANC1, y, z), (-1, 0, 0), 12.0) for y, z in TORN_ABAJO])
+    m["tuercas_abajo"] = sum_m([tuerca((X_RESP0, y, z), (-1, 0, 0)) for y, z in TORN_ABAJO])
+    m["tornillos_arriba"] = sum_m([tornillo((x, y, ANC_TOP), (0, 0, -1), 10.0) for x, y in TORN_CUB])
+    m["tuercas_t_arriba"] = sum_m([tuerca_t_arriba(x, y, "y") for x, y in TORN_CUB])
+    m["tornillos_orejas"] = sum_m([tornillo((X_PIV + dx, Y_OREJA0, Z_SV_C + dz), (0, 1, 0), 10.0)
+                                   for dx in (-SV_H / 2, SV_H / 2) for dz in (-SV_G / 2, SV_G / 2)])
+    m["tornillo_pivote"] = tornillo((X_PIV, Y_BRAZO1, Z_PIV), (0, -1, 0), 20.0)
+    m["tuerca_pivote"] = tuerca((X_PIV, YI, Z_PIV), (0, -1, 0), alto=4.0)
+    z_ab = Z_CUB + 6.0
+    tapa_xy = [(-110.0, 30.0), (-110.0, -30.0), (55.0, 60.0), (0.0, -31.0)]
+    m["tornillos_tapa"] = sum_m([tornillo((x, y, z_ab), (0, 0, -1), 14.0) for x, y in tapa_xy])
+    m["tuercas_t_tapa"] = sum_m([tuerca_t_arriba(-110.0, 30.0, "y"), tuerca_t_arriba(-110.0, -30.0, "y"),
+                                 tuerca_t_arriba(55.0, 60.0, "x"), tuerca_t_arriba(0.0, -31.0, "y")])
+    return m
+
+
+def sum_m(lista):
+    t = None
+    for k in lista:
+        t = k if t is None else t + k
+    return t
 
 
 def electronica():
@@ -271,18 +343,6 @@ def electronica():
     ant2 = cil_z(0.0, 0.0, 0.8, 0.0, 42.0, 12).rotate([0.0, -60.0, 0.0]).translate([-92.0, 85.0, 129.0])
     partes["antenas"] = (ant + ant2, "antena")
     return partes
-
-
-def tornilleria_superior():
-    t = None
-    for x, y in TORN_CUB:
-        c = cil_z(x, y, 2.9, ANC_TOP, ANC_TOP + 1.7, 24)
-        t = c if t is None else t + c
-    for x, y in [(-110.0, 30.0), (-110.0, -30.0), (55.0, 60.0)]:      # orejas de la tapa
-        zt = Z_CUB + 4.0 + 6.0
-        t += cil_z(x, y, 2.9, zt, zt + 1.7, 24)
-    t += cil_y(X_PIV, Z_PIV, 2.9, Y_BRAZO1, Y_BRAZO1 + 1.7, 24)   # pivote izquierdo
-    return t
 
 
 # ---------------------------------------------------------------- escena
@@ -336,7 +396,8 @@ def construir():
     pon("corral", corral(), "petg_grafito", "torneo")
     pon("anclaje", anclaje(), "petg_grafito", "torneo")
     pon("ds3225", ds3225(), "servo", "torneo")
-    pon("tornilleria", tornilleria_superior(), "tornillo", "torneo")
+    for nombre, man in montaje().items():
+        pon(nombre, man, "laton" if nombre.startswith("tuerca") else "tornillo", "montaje")
     pon("cubo_bandera", caja_r(140.0, 220.0, -40.0, 40.0, 0.0, 80.0, 1.0), "cubo", "cubo")
     return piezas
 
@@ -344,7 +405,8 @@ def construir():
 def compuerta_local():
     """Compuerta cerrada y horn, con el eje de giro en el origen (x = 0, z = 0)."""
     c = compuerta(0.0).translate([-X_PIV, 0.0, -Z_PIV])
-    h, t = horn_local()
+    h = horn_local()
+    t = sum_m([tornillo((0.0, -Y_BRAZO0 - 3.5, -r), (0, -1, 0), 8.0) for r in (20.69, 24.37)])  # M3x8 con la cabeza metida
     return c, h, t
 
 
@@ -361,7 +423,7 @@ def exportar(out):
     # compuerta: nodo con origen en el eje (en glTF el eje de giro es Z)
     c, h, t = compuerta_local()
     piv = np.eye(4); piv[:3, 3] = [X_PIV, Z_PIV, 0.0]          # (x, z, -y) del eje: y = 0
-    for nombre, man, material in (("compuerta", c, "petg_naranja"), ("horn", h, "horn"), ("tornillo_horn", t, "tornillo")):
+    for nombre, man, material in (("compuerta", c, "petg_naranja"), ("horn", h, "horn"), ("tornillos_horn", t, "tornillo")):
         tm = a_tm(man)
         mundo = tm.copy(); mundo.apply_translation([X_PIV, 0.0, Z_PIV]); todo.append(mundo)
         tm.apply_transform(R_GLTF)
