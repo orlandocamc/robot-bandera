@@ -1,5 +1,5 @@
 """
-Piezas del robot bandera para el torneo (26-nov-2026), en PETG.
+Piezas del robot bandera para el torneo (26-nov-2026; v5 del 27-nov), en PETG.
 Marco del robot: X adelante, Y izquierda, Z arriba, mm. x = 0 en el travesano central,
 z = 0 en el piso. Datos de robot-bandera/medidas_reales.md y electronica_v05.md.
 
@@ -238,7 +238,7 @@ def tapa():
         s += prisma_xz([(TAPA_X0 + 0.1, Z_CUB), (-104.0, Z_CUB), (-104.0, zt), (TAPA_X0 + 0.1, zt + 19.9)],
                        y - 7.0, y + 7.0)
         s -= cil_z(-110.0, y, 1.7, Z_CUB - 1.0, zt + 30.0)
-        # avellanado y paso por el techo: el tornillo y la llave Allen entran desde arriba (M3x12)
+        # avellanado y paso por el techo: el tornillo y la llave Allen entran desde arriba (M3x14)
         s -= cil_z(-110.0, y, 3.6, Z_CUB + 6.0, TAPA_TOP + 1.0)
     # oreja adelante (55, 60), pegada a la pared delantera
     s += prisma_xz([(49.0, Z_CUB), (TAPA_X1 - 0.1, Z_CUB), (TAPA_X1 - 0.1, zt + 8.0), (49.0, zt)], 53.0, 67.0)
